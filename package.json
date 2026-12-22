@@ -13,7 +13,7 @@
     "test:server": "pnpm --filter @deckos/server test",
     "test:client": "pnpm --filter @deckos/client test",
     "test:coverage": "pnpm --filter @deckos/server test:coverage && pnpm --filter @deckos/client test:coverage",
-    "clean": "pnpm -r clean",
+    "clean": "pnpm -r run clean",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write \"**/*.{ts,tsx,css,json,md}\"",
